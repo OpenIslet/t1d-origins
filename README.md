@@ -8,20 +8,22 @@ OpenIslet investigates proposed explanations for how type 1 diabetes starts. Eac
 
 | ID | Proposed explanation | Research record |
 | --- | --- | --- |
-| [ORIGINS-001](https://openislet.org/t1d-origins#step-assessments) | Antiviral RNase L RNA rewriting as a source of beta-cell neoantigens | [Reader edition](https://openislet.org/research/islet-gaze-conjecture-26-evidence) · [Academic preprint, revision 2.6](https://doi.org/10.5281/zenodo.25509820) |
+| [ORIGINS-001](https://openislet.org/t1d-origins#ORIGINS-001) | Antiviral RNase L RNA rewriting as a source of beta-cell neoantigens | [Latest paper](https://openislet.org/research/origins-001) · [v2 on Zenodo](https://doi.org/10.5281/zenodo.25668704) · [Technical supplement](https://openislet.org/research/origins-001/v2/supplement) |
 
 A candidate is a hypothesis. Its place in this directory does not establish causation. Evidence that challenges an explanation is as valuable as evidence in its favour.
 
 ## How to contribute
 
 - **Check an existing candidate.** [Share evidence, a correction or a question](https://openislet.org/t1d-origins#reader-discussion). Include the claim or finding ID, the source and what you think it changes.
-- **Respond to a paper.** [Join the reader discussion](https://openislet.org/research/islet-gaze-conjecture-26-evidence#reader-discussion). A reply can lead to a research contribution. You can link to analysis or reproducible material you have permission to share.
+- **Respond to a paper.** [Join the reader discussion](https://openislet.org/research/origins-001#reader-discussion). A reply can lead to a research contribution. You can link to analysis or reproducible material you have permission to share.
 - **Propose another explanation.** [Prepare an Origins Candidate Proposal](https://openislet.org/t1d-origins#propose). Explain the mechanism, the evidence both ways, its biggest uncertainty and what would count against it.
 - **Suggest a change to Islet-1.** Use an [Islet Improvement Proposal](https://openislet.org/submit).
 
-GitHub discussions are public. Keep private medical and identifying information out of posts. The website explains [how to submit a GitHub comment for review](https://openislet.org/research/islet-gaze-conjecture-26-evidence#reader-discussion).
+GitHub discussions are public. Keep private medical and identifying information out of posts. The website explains [how to submit a GitHub comment for review](https://openislet.org/research/origins-001#reader-discussion).
 
 ## Finding the original research package
+
+[Earlier reader edition](https://openislet.org/research/islet-gaze-conjecture-26-evidence) · [Academic preprint, revision 2.6](https://doi.org/10.5281/zenodo.25509820)
 
 The first candidate grew out of the Islet-GAZE work. Its original paper, code, audit tables and figure sources stay at the same paths so earlier analysis and citation instructions still work. The documentation below applies specifically to that research package. For an exact edition, cite its versioned record.
 
